@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="bn" translate="no" class="scroll-smooth notranslate">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google" content="notranslate">
+    <title>NAT-TEST তথ্য সংশোধন (Correction) নীতিমালা ও জরুরি নোটিশ</title>
+
+    <!-- Google Fonts: Noto Sans Bengali -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            DEFAULT: '#0F2A4A',
+                            light: '#1A3E68',
+                            dark: '#091B30',
+                        },
+                        crimson: {
+                            DEFAULT: '#C8102E',
+                            light: '#E02442',
+                            soft: '#FDF2F4',
+                        },
+                        surface: '#F4F6F9',
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans Bengali"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Smooth Transition Styles -->
+    <style>
+        body {
+            font-family: 'Noto Sans Bengali', sans-serif;
+            background-color: #F4F6F9;
+            color: #1E293B;
+        }
+
+        /* Accordion Smooth Transition */
+        .faq-content {
+            display: grid;
+            grid-template-rows: 0fr;
+            transition: grid-template-rows 0.3s ease-out;
+        }
+
+        .faq-item[data-open="true"] .faq-content {
+            grid-template-rows: 1fr;
+        }
+
+        .faq-inner {
+            overflow: hidden;
+        }
+
+        .faq-chevron {
+            transition: transform 0.25s ease;
+        }
+
+        .faq-item[data-open="true"] .faq-chevron {
+            transform: rotate(180deg);
+        }
+
+        /* Hide horizontal scrollbar on quick-jump nav */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+
+<body class="antialiased selection:bg-navy selection:text-white">
+
+    <!-- Top Header Banner -->
+    <header class="bg-navy text-white relative overflow-hidden">
+        <!-- Subtle decorative accent bar -->
+        <div class="h-1.5 w-full bg-crimson"></div>
+
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 relative z-10">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+                <div class="space-y-3">
+                    <h1 class="text-2xl sm:text-3xl md:text-3xl font-bold tracking-tight leading-snug">
+                        NAT-TEST তথ্য সংশোধন (Correction) নীতিমালা ও জরুরি নোটিশ
+                    </h1>
+                    <p class="text-blue-100/90 text-sm sm:text-base max-w-2xl leading-relaxed">
+                        পরীক্ষার্থীদের তথ্য সংশোধন প্রক্রিয়া সহজ ও দ্রুততর করার জন্য হালনাগাদ নির্দেশিকা। আবেদন করার
+                        পূর্বে সম্পূর্ণ নোটিশটি মনোযোগ দিয়ে পড়ুন।
+                    </p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sticky Quick-Jump Navigation Bar -->
+    <nav class="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-slate-200/90 shadow-sm">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div id="quick-nav"
+                class="flex items-center md:justify-center gap-2 sm:gap-2.5 overflow-x-auto py-3 text-xs sm:text-sm font-semibold whitespace-nowrap no-scrollbar">
+                <a href="#summary-table" data-section="summary-table"
+                    class="nav-pill group inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-navy bg-navy text-white shadow-sm transition-all duration-200 shrink-0">
+                    <svg class="w-4 h-4 text-crimson-light group-[.is-inactive]:text-slate-400 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M3 10h18M3 14h18m-9-4v8m-7 0h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+                    </svg>
+                    <span>একনজরে সারসংক্ষেপ</span>
+                </a>
+                <a href="#profile-edit" data-section="profile-edit"
+                    class="nav-pill is-inactive group inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-slate-200 bg-slate-50/80 text-slate-700 hover:border-navy/40 hover:bg-white hover:text-navy hover:shadow-sm transition-all duration-200 shrink-0">
+                    <svg class="w-4 h-4 text-slate-400 group-hover:text-crimson transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+                    </svg>
+                    <span>প্রোফাইল ইডিট</span>
+                </a>
+                <a href="#correction-stages" data-section="correction-stages"
+                    class="nav-pill is-inactive group inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-slate-200 bg-slate-50/80 text-slate-700 hover:border-navy/40 hover:bg-white hover:text-navy hover:shadow-sm transition-all duration-200 shrink-0">
+                    <svg class="w-4 h-4 text-slate-400 group-hover:text-crimson transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path>
+                    </svg>
+                    <span>সংশোধনের ধাপসমূহ</span>
+                </a>
+                <a href="#institutional-report" data-section="institutional-report"
+                    class="nav-pill is-inactive group inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-slate-200 bg-slate-50/80 text-slate-700 hover:border-navy/40 hover:bg-white hover:text-navy hover:shadow-sm transition-all duration-200 shrink-0">
+                    <svg class="w-4 h-4 text-slate-400 group-hover:text-crimson transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                    </svg>
+                    <span>প্রাতিষ্ঠানিক মার্কশিট</span>
+                </a>
+                <a href="#faq" data-section="faq"
+                    class="nav-pill is-inactive group inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-slate-200 bg-slate-50/80 text-slate-700 hover:border-navy/40 hover:bg-white hover:text-navy hover:shadow-sm transition-all duration-200 shrink-0">
+                    <svg class="w-4 h-4 text-slate-400 group-hover:text-crimson transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                    </svg>
+                    <span>সচরাচর জিজ্ঞাসিত প্রশ্ন (FAQ)</span>
+                </a>
+            </div>
+        </div>
+        <!-- Subtle Reading Progress Bar -->
+        <div class="h-0.5 w-full bg-slate-100">
+            <div id="read-progress" class="h-full bg-crimson transition-all duration-150 ease-out" style="width: 0%"></div>
+        </div>
+    </nav>
+
+    <!-- Main Content Container -->
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 space-y-10">
+
+        <!-- SECTION 1: Quick Summary Comparison Table -->
+        <section id="summary-table" class="scroll-mt-20">
+            <div class="flex items-center gap-3 mb-4">
+                <div class="w-1.5 h-7 bg-crimson rounded-full"></div>
+                <h2 class="text-xl sm:text-2xl font-bold text-navy">একনজরে সকল সংশোধন ধাপ</h2>
+            </div>
+            <p class="text-slate-600 text-sm sm:text-base mb-5">
+                আপনার বর্তমান অবস্থা অনুযায়ী কোন ধাপে, কখন এবং কীভাবে তথ্য সংশোধন করতে পারবেন তা নিচের ৪-কলামের টেবিলে
+                সংক্ষেপে দেওয়া হলো:
+            </p>
+
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse min-w-[640px]">
+                        <thead>
+                            <tr class="bg-navy text-white text-sm">
+                                <th class="py-3.5 px-4 font-semibold w-[27%]">কারেকশন ধাপ</th>
+                                <th class="py-3.5 px-4 font-semibold w-[18%]">সংশোধন ফি</th>
+                                <th class="py-3.5 px-4 font-semibold w-[25%]">কারেশনের মাধ্যম</th>
+                                <th class="py-3.5 px-4 font-semibold w-[30%]">ফলাফল ও প্রাপ্তি</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200 text-sm text-slate-700">
+                            <!-- Row 1: Profile Edit -->
+                            <tr class="hover:bg-slate-50/80 transition-colors">
+                                <td class="py-4 px-4 align-top">
+                                    <span class="font-bold text-navy block">১. প্রোফাইল ইডিট (Student Portal)</span>
+                                    <span
+                                        class="mt-1 inline-flex items-start gap-1.5 text-xs font-medium text-slate-500">
+                                        <svg class="w-3.5 h-3.5 text-emerald-600 shrink-0 mt-0.5" fill="none"
+                                            stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                        </svg>
+                                        <span>প্রতি মাসের ১ থেকে ৫ তারিখ</span>
+                                    </span>
+                                </td>
+                                <td class="py-4 px-4 align-top">
+                                    <span
+                                        class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800">
+                                        বিনামূল্যে
+                                    </span>
+                                </td>
+                                <td class="py-4 px-4 align-top"><a href="https://ulsai.com.bd/profile" target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="font-semibold text-navy underline decoration-emerald-600/50 underline-offset-2 hover:text-emerald-700 transition-colors">Student
+                                        Portal/ Edit Profile</a> থেকে নিজেই এডিট করা যাবে
+                                </td>
+                                <td class="py-4 px-4 align-top">পরবর্তী সকল পরীক্ষার জন্য প্রোফাইল তথ্য স্থায়ীভাবে
+                                    কার্যকর হবে।</td>
+                            </tr>
+                            <!-- Row 2: Pre-Exam Correction -->
+                            <tr class="hover:bg-slate-50/80 transition-colors">
+                                <td class="py-4 px-4 align-top">
+                                    <span class="font-bold text-navy block">২. Pre-Exam Correction</span>
+                                    <span
+                                        class="mt-1 inline-flex items-start gap-1.5 text-xs font-medium text-slate-500">
+                                        <svg class="w-3.5 h-3.5 text-emerald-600 shrink-0 mt-0.5" fill="none"
+                                            stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                        </svg>
+                                        <span>এডমিট কার্ড ইস্যু / সেন্ড করার পর থেকে ২ দিন</span>
+                                    </span>
+                                </td>
+                                <td class="py-4 px-4 align-top">
+                                    <span
+                                        class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800">
+                                        বিনামূল্যে
+                                    </span>
+                                </td>
+                                <td class="py-4 px-4 align-top"><a href="https://ulsai.com.bd/correction-portal" target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="font-semibold text-navy underline decoration-crimson/50 underline-offset-2 hover:text-crimson transition-colors">Correction
+                                        Portal</a>
+                                    <span class="text-xs text-slate-500 block mt-0.5">NID বা
+                                        Passport অনুসারে সংশোধন হবে</span>
+                                </td>
+                                <td class="py-4 px-4 align-top">পরীক্ষার আগেই (বৃহস্পতি বা শুক্রবারের মধ্যে) ইমেইলে ও
+                                    প্রোফাইলে সংশোধিত এডমিট কার্ড আপডেট হবে।</td>
+                            </tr>
+                            <!-- Row 3: After-Exam Correction -->
+                            <tr class="hover:bg-slate-50/80 transition-colors">
+                                <td class="py-4 px-4 align-top">
+                                    <span class="font-bold text-navy block">৩. After-Exam Correction</span>
+                                    <span
+                                        class="mt-1 inline-flex items-start gap-1.5 text-xs font-medium text-slate-500">
+                                        <svg class="w-3.5 h-3.5 text-amber-600 shrink-0 mt-0.5" fill="none"
+                                            stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                        </svg>
+                                        <span>পরীক্ষার দিন ও তার পরবর্তী ২ দিন</span>
+                                    </span>
+                                </td>
+                                <td class="py-4 px-4 align-top">
+                                    <span
+                                        class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-100 text-amber-800">
+                                        ১,০০০ টাকা (BDT)
+                                    </span>
+                                </td>
+                                <td class="py-4 px-4 align-top"><a href="https://ulsai.com.bd/correction-portal" target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="font-semibold text-navy underline decoration-crimson/50 underline-offset-2 hover:text-crimson transition-colors">Correction
+                                        Portal</a><span
+                                        class="text-xs text-slate-500 block mt-0.5">সংশোধনের শেষ সুযোগ</span></td>
+                                <td class="py-4 px-4 align-top">পরীক্ষার দিন থেকে ৭ দিনের মধ্যে সংশোধিত এডমিট কার্ড;
+                                    ইমেইলে সংশোধিত স্কোরশিট ও যথাসময়ে সংশোধিত সার্টিফিকেট।</td>
+                            </tr>
+                            <!-- Row 4: After Score Report Issue -->
+                            <tr class="hover:bg-slate-50/80 transition-colors bg-crimson-soft/30">
+                                <td class="py-4 px-4 align-top">
+                                    <span class="font-bold text-crimson block">৪. মার্কশিট প্রকাশের পর (After Score
+                                        Report Issued)</span>
+                                    <span
+                                        class="mt-1 inline-flex items-start gap-1.5 text-xs font-medium text-rose-700/80">
+                                        <svg class="w-3.5 h-3.5 text-crimson shrink-0 mt-0.5" fill="none"
+                                            stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                        </svg>
+                                        <span>ইমেইলে করার মাধ্যমে</span>
+                                    </span>
+                                </td>
+                                <td class="py-4 px-4 align-top">
+                                    <span
+                                        class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-rose-100 text-rose-800">
+                                        ১,০০০ টাকা (BDT)
+                                    </span>
+                                </td>
+                                <td class="py-4 px-4 align-top"><a href="mailto:nat.dhaka@ulsai.com.bd"
+                                        class="font-semibold text-crimson underline decoration-crimson/40 underline-offset-2 hover:text-navy transition-colors">nat.dhaka@ulsai.com.bd</a>
+                                    ইমেলে যথাযথ ডকুমেন্টস সামেদ আবেদন
+                                    করতে হবে। </td>
+                                <td class="py-4 px-4 align-top">অনুমোদিত হলে শুধু জাপানের অফিসিয়াল রেকর্ডে আপডেট হবে।
+                                    কোনো স্কোরশিট/সার্টিফিকেট রি-ইস্যু হবে না; প্রয়োজনে প্রাতিষ্ঠানিক মার্কশিট
+                                    (Certificate of Merit) নিতে হবে।</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Quick Stage Finder Widget -->
+        <section class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5 sm:p-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+                <h3 class="text-base sm:text-lg font-bold text-navy flex items-center gap-2">
+                    <svg class="w-5 h-5 text-crimson" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z">
+                        </path>
+                    </svg>
+                    আমি কোন ধাপে আবেদন করব? (সহজ গাইড)
+                </h3>
+                <span class="text-xs text-slate-500">আপনার বর্তমান অবস্থা নির্বাচন করুন</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 mb-4" id="stage-buttons">
+                <button type="button" onclick="selectStage('profile', this)"
+                    class="stage-btn text-left p-3 rounded-xl border border-slate-200 hover:border-navy bg-slate-50 text-sm font-medium text-slate-700 transition-all cursor-pointer">
+                    ভবিষ্যতের পরীক্ষার জন্য প্রোফাইল ঠিক করতে চাই
+                </button>
+                <button type="button" onclick="selectStage('pre', this)"
+                    class="stage-btn text-left p-3 rounded-xl border border-slate-200 hover:border-navy bg-slate-50 text-sm font-medium text-slate-700 transition-all cursor-pointer">
+                    এডমিট কার্ড পেয়েছি, কিন্তু পরীক্ষা এখনো হয়নি
+                </button>
+                <button type="button" onclick="selectStage('after', this)"
+                    class="stage-btn text-left p-3 rounded-xl border border-slate-200 hover:border-navy bg-slate-50 text-sm font-medium text-slate-700 transition-all cursor-pointer">
+                    আজ পরীক্ষা দিয়েছি বা পরীক্ষার ২ দিনের মধ্যে আছি
+                </button>
+                <button type="button" onclick="selectStage('issued', this)"
+                    class="stage-btn text-left p-3 rounded-xl border border-slate-200 hover:border-navy bg-slate-50 text-sm font-medium text-slate-700 transition-all cursor-pointer">
+                    স্কোর রিপোর্ট / মার্কশিট ইতিমধ্যে প্রকাশিত হয়ে গেছে
+                </button>
+            </div>
+
+            <div id="stage-result"
+                class="hidden rounded-xl bg-blue-50/70 border border-blue-200 p-4 text-sm text-slate-800">
+                <!-- Dynamic content injected via JS -->
+            </div>
+        </section>
+
+        <!-- SECTION 2: Student Portal Profile Edit -->
+        <section id="profile-edit" class="scroll-mt-20">
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 sm:p-8 relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-1.5 h-full bg-emerald-600"></div>
+                <div class="flex flex-col md:flex-row md:items-start gap-5">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+                        </svg>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex flex-wrap items-center gap-2.5">
+                            <h2 class="text-xl sm:text-2xl font-bold text-navy">স্টুডেন্ট পোর্টাল প্রোফাইল ইডিট</h2>
+                            <span
+                                class="px-3 py-0.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800">সম্পূর্ণ
+                                বিনামূল্যে</span>
+                        </div>
+                        <p class="text-slate-700 leading-relaxed text-sm sm:text-base">
+                            NAT-TEST পরীক্ষার কারেকশন প্রক্রিয়া সহজ এবং পরীক্ষা ও ফলাফল আরও দ্রুত প্রক্রিয়াকরণের লক্ষ্যে
+                            <strong>Student Portal-এ প্রোফাইল ইডিট অপশন প্রতি মাসের ১ তারিখ থেকে ৫ তারিখ
+                                পর্যন্ত</strong> চালু রাখা হবে।
+                        </p>
+                        <p class="text-slate-700 leading-relaxed text-sm sm:text-base">
+                            যাঁদের প্রোফাইলে তথ্যগত ভুল রয়েছে, তাঁদের এই সময়ের মধ্যে সম্পূর্ণ বিনামূল্যে নিজেদের তথ্য
+                            সংশোধন করার জন্য অনুরোধ করা যাচ্ছে। প্রোফাইল সংশোধন করা হলে তা <strong>পরবর্তী সকল পরীক্ষার
+                                জন্য স্থায়ীভাবে কার্যকর হবে</strong>।
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: Required Documents & Warning Box -->
+        <section class="print-break-inside-avoid">
+            <div class="bg-amber-50/70 rounded-2xl border border-amber-200 p-6 sm:p-7">
+                <div class="flex items-center gap-3 mb-4">
+                    <div
+                        class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center shrink-0">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h2 class="text-lg sm:text-xl font-bold text-amber-950">আবশ্যক ডকুমেন্টস ও জরুরি সতর্কতা</h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5">
+                    <div class="bg-white rounded-xl p-4 border border-amber-200/80">
+                        <h3 class="font-bold text-navy text-sm sm:text-base mb-1.5 flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-navy"></span>
+                            সাধারণ তথ্য সংশোধন (নাম, জন্ম তারিখ ইত্যাদি)
+                        </h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Pre-Exam অথবা After-Exam যেভাবেই আবেদন করেন না কেন, আবেদনের সাথে <strong>NID, Passport অথবা
+                                ইংরেজি জন্ম নিবন্ধনের (English Birth Certificate)</strong> স্পষ্ট স্ক্যান কপি আপলোড করতে
+                            হবে।
+                        </p>
+                    </div>
+
+                    <div class="bg-white rounded-xl p-4 border border-amber-200/80">
+                        <h3 class="font-bold text-crimson text-sm sm:text-base mb-1.5 flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-crimson"></span>
+                            ছবি পরিবর্তন বা সংশোধন
+                        </h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            ছবি পরিবর্তন বা সংশোধনের ক্ষেত্রে <strong>শুধুমাত্র NID অথবা Passport-এর স্ক্যান
+                                কপি</strong> গ্রহণযোগ্য। (এক্ষেত্রে জন্ম নিবন্ধন গ্রহণযোগ্য নয়)।
+                        </p>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-white/90 rounded-xl p-4 border-l-4 border-crimson text-sm text-slate-700 leading-relaxed space-y-1.5">
+                    <p><strong class="text-crimson">সতর্কতা:</strong> যাঁরা আবেদনের সাথে উপযুক্ত ও সঠিক ডকুমেন্ট সাবমিট
+                        করবেন না, তাঁদের আবেদন সরাসরি <strong>বাতিল</strong> করা হবে এবং বাকিদের কারেকশন প্রক্রিয়া
+                        সম্পন্ন করা হবে।</p>
+                    <p>যদি কেউ ১ম ধাপ (Pre-Exam Correction) মিস করেন, তবে ২য় ধাপে (After-Exam Correction) এবং সেটিও মিস
+                        করলে ৩য় ধাপ অর্থাৎ প্রাতিষ্ঠানিক মার্কশিটের (Institutional Score Report) প্রক্রিয়ায় যেতে হবে।
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: 3-Stage Exam-Specific Correction -->
+        <section id="correction-stages" class="scroll-mt-20">
+            <div class="flex items-center gap-3 mb-2">
+                <div class="w-1.5 h-7 bg-crimson rounded-full"></div>
+                <h2 class="text-xl sm:text-2xl font-bold text-navy">পরীক্ষাকেন্দ্রিক সংশোধনের ৩টি ধাপ</h2>
+            </div>
+            <p class="text-slate-600 text-sm sm:text-base mb-6">
+                NAT-TEST পরীক্ষার তথ্য সংশোধন মোট ৩টি ধাপে পরিচালিত হয়:
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Stage 1 Card -->
+                <div
+                    class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 rounded-lg bg-navy text-white text-xs font-bold">ধাপ ১</span>
+                            <span
+                                class="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">বিনামূল্যে</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-navy mb-2">Pre-Exam Correction</h3>
+                        <p class="text-xs font-semibold text-slate-500 uppercase tracking-wide mb-3">সময়: এডমিট কার্ড
+                            ইস্যুর পর থেকে ২ দিন</p>
+                        <ul class="space-y-2.5 text-sm text-slate-700">
+                            <li class="flex items-start gap-2">
+                                <span class="text-emerald-600 font-bold mt-0.5">✓</span>
+                                <span>এডমিট কার্ড ইস্যু/প্রেরণের পর থেকে ২ দিন Correction Portal-এর মাধ্যমে আবেদন গ্রহণ
+                                    করা হয়।</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-emerald-600 font-bold mt-0.5">✓</span>
+                                <span>সাধারণত এই সংশোধনগুলো পরীক্ষার আগেই সম্পন্ন হয়ে আসে।</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-emerald-600 font-bold mt-0.5">✓</span>
+                                <span>পরীক্ষার আগেই (সাধারণত বৃহস্পতিবার বা শুক্রবার) সংশোধিত এডমিট কার্ড পরীক্ষার্থীর
+                                    ইমেইলে ও প্রোফাইলে আপডেট করে দেওয়া হয়।</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Stage 2 Card -->
+                <div
+                    class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 rounded-lg bg-navy text-white text-xs font-bold">ধাপ ২</span>
+                            <span class="px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 text-xs font-bold">ফি:
+                                ১,০০০ টাকা</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-navy mb-2">After-Exam Correction</h3>
+                        <p class="text-xs font-semibold text-slate-500 uppercase tracking-wide mb-3">সময়: পরীক্ষার দিন ও
+                            পরবর্তী ২ দিন (শেষ সুযোগ)</p>
+                        <ul class="space-y-2.5 text-sm text-slate-700">
+                            <li class="flex items-start gap-2">
+                                <span class="text-amber-600 font-bold mt-0.5">✓</span>
+                                <span>পরীক্ষার দিন ও তার পরবর্তী ২ দিনের জন্য শেষবারের মতো কারেকশন পোর্টাল ওপেন করা
+                                    হয়।</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-amber-600 font-bold mt-0.5">✓</span>
+                                <span>আবেদনের জন্য <strong>১,০০০ টাকা (BDT)</strong> ফি পরিশোধ করতে হবে।</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-amber-600 font-bold mt-0.5">✓</span>
+                                <span>আবেদন অনুমোদিত হলে পরীক্ষার দিন থেকে ৭ দিনের মধ্যে Revised Admit Card, ইমেইলে
+                                    Corrected Score Sheet এবং যথাসময়ে সংশোধিত সার্টিফিকেট পাবেন।</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Stage 3 Card -->
+                <div
+                    class="bg-white rounded-2xl shadow-sm border border-rose-200 p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 rounded-lg bg-crimson text-white text-xs font-bold">ধাপ ৩</span>
+                            <span
+                                class="px-2.5 py-0.5 rounded-full bg-rose-100 text-rose-800 text-xs font-bold">রি-ইস্যু
+                                হয় না</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-crimson mb-2">স্কোর রিপোর্ট প্রকাশের পর</h3>
+                        <p class="text-xs font-semibold text-slate-500 uppercase tracking-wide mb-3">After Score Report
+                            Issue</p>
+                        <ul class="space-y-2.5 text-sm text-slate-700">
+                            <li class="flex items-start gap-2">
+                                <span class="text-crimson font-bold mt-0.5">!</span>
+                                <span>Score Report ও Certificate একবারই ইস্যু হয়; তা কখনোই রিভাইজ বা রি-ইস্যু করা হয়
+                                    না।</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-crimson font-bold mt-0.5">!</span>
+                                <span>মার্কশিট প্রকাশের পর সাধারণত কোনো আবেদন গ্রহণ করা হয় না। তবে সরকারি ফটো আইডিসহ
+                                    সরাসরি NAT-TEST ঢাকা অফিসে যোগাযোগ করলে ও জাপান কর্তৃপক্ষ অনুমোদন করলে কেবল জাপানের
+                                    অফিসিয়াল রেকর্ড আপডেট হবে।</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-crimson font-bold mt-0.5">!</span>
+                                <span>কোনো নতুন স্কোরশিট বা সার্টিফিকেট দেওয়া হবে না; প্রমাণের জন্য প্রাতিষ্ঠানিক
+                                    মার্কশিটের আবেদন করতে হবে।</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: Institutional Score Report / Certificate of Merit -->
+        <section id="institutional-report" class="scroll-mt-20">
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                <!-- Header Strip -->
+                <div class="bg-navy text-white px-6 py-5 sm:px-8">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <div>
+                            <span class="text-xs font-semibold uppercase tracking-wider text-blue-200">অফিসিয়াল ফলাফল
+                                প্রমাণের নিয়মাবলি</span>
+                            <h2 class="text-xl sm:text-2xl font-bold mt-0.5">
+                                প্রাতিষ্ঠানিক মার্কশিট বা Certificate of Merit (成績証明)
+                            </h2>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-6 sm:p-8 space-y-6">
+                    <p class="text-slate-700 text-sm sm:text-base leading-relaxed">
+                        স্কোর রিপোর্ট বা সার্টিফিকেট প্রকাশের পর তথ্য সংশোধিত হলে কোনো নতুন কপি রি-ইস্যু করা হয় না।
+                        এক্ষেত্রে কোনো স্কুল, বিশ্ববিদ্যালয়, কোম্পানি বা প্রতিষ্ঠানের যদি আপনার ফলাফলের অফিসিয়াল
+                        প্রমাণের প্রয়োজন হয়, তবে সংশ্লিষ্ট প্রতিষ্ঠান জাপানের <strong>Senmon Kyouiku Publishing</strong>
+                        বরাবর <strong>"Certificate of Merit (成績証明)"</strong>-এর জন্য আবেদন করতে পারবে।
+                    </p>
+
+                    <!-- 6 Official Rules with Numbered Badges -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="flex items-start gap-3.5 p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                            <span
+                                class="w-7 h-7 rounded-full bg-navy text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">১</span>
+                            <p class="text-sm text-slate-700 leading-relaxed">
+                                শুধুমাত্র প্রতিষ্ঠান (বিশ্ববিদ্যালয়, জুনিয়র কলেজ, ভোকেশনাল স্কুল, জাপানিজ ল্যাঙ্গুয়েজ
+                                স্কুল, কোম্পানি ও কো-অপারেটিভ) এটি পেতে পারে। <strong>পরীক্ষার্থী নিজে নিজের জন্য আবেদন
+                                    করতে পারবেন না।</strong>
+                            </p>
+                        </div>
+
+                        <div class="flex items-start gap-3.5 p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                            <span
+                                class="w-7 h-7 rounded-full bg-navy text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">২</span>
+                            <p class="text-sm text-slate-700 leading-relaxed">
+                                আবেদন করার পূর্বে প্রতিষ্ঠানকে অবশ্যই <strong>পরীক্ষার্থীর সম্মতি (Consent)</strong>
+                                নিতে হবে।
+                            </p>
+                        </div>
+
+                        <div class="flex items-start gap-3.5 p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                            <span
+                                class="w-7 h-7 rounded-full bg-navy text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">৩</span>
+                            <p class="text-sm text-slate-700 leading-relaxed">
+                                প্রতিষ্ঠানকে নির্ধারিত <strong>এক্সেল (Excel) ফর্ম</strong> পূরণ করে ইমেইলের মাধ্যমে জমা
+                                দিতে হবে।
+                            </p>
+                        </div>
+
+                        <div class="flex items-start gap-3.5 p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                            <span
+                                class="w-7 h-7 rounded-full bg-navy text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">৪</span>
+                            <p class="text-sm text-slate-700 leading-relaxed">
+                                ফর্মে পরীক্ষার্থীর <strong>Examinee Number</strong> এবং <strong>রোমান (ইংরেজি) অক্ষরে
+                                    নাম</strong> হুবহু এডমিট কার্ড অনুযায়ী উল্লেখ করতে হবে।
+                            </p>
+                        </div>
+
+                        <div class="flex items-start gap-3.5 p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                            <span
+                                class="w-7 h-7 rounded-full bg-navy text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">৫</span>
+                            <p class="text-sm text-slate-700 leading-relaxed">
+                                শুধুমাত্র <strong>বিগত ২ অর্থবছরের (Past two fiscal years)</strong> মধ্যে অনুষ্ঠিত
+                                পরীক্ষাগুলোর জন্য এটি ইস্যু করা হয়।
+                            </p>
+                        </div>
+
+                        <div class="flex items-start gap-3.5 p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                            <span
+                                class="w-7 h-7 rounded-full bg-navy text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">৬</span>
+                            <p class="text-sm text-slate-700 leading-relaxed">
+                                এটি ইস্যু করতে কোনো ফি লাগে না, তবে ডকুমেন্ট গ্রহণের সময় <strong>ডেলিভারি চার্জ
+                                    প্রতিষ্ঠানকে পরিশোধ করতে হবে</strong>। এটি শুধুমাত্র প্রতিষ্ঠানের প্রকাশিত অফিসিয়াল
+                                ঠিকানায় পাঠানো হয়।
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Official Action Links -->
+                    <div class="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+                        <a href="https://nat-test.jp/documents/seiseki_syoumei_Excel.xlsx" target="_blank"
+                            rel="noopener noreferrer"
+                            class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-crimson text-white font-semibold text-sm shadow-sm hover:bg-crimson-light transition-colors">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
+                            </svg>
+                            আবেদন ফর্ম ডাউনলোড করুন (Excel)
+                        </a>
+                        <a href="https://nat-test.jp/contents/institution_score_report.html" target="_blank"
+                            rel="noopener noreferrer"
+                            class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-navy text-white font-semibold text-sm shadow-sm hover:bg-navy-light transition-colors">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14">
+                                </path>
+                            </svg>
+                            অফিসিয়াল তথ্য দেখুন (Japanese)
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6: Interactive FAQ Accordion -->
+        <section id="faq" class="scroll-mt-20">
+            <div class="flex items-center gap-3 mb-2">
+                <div class="w-1.5 h-7 bg-crimson rounded-full"></div>
+                <h2 class="text-xl sm:text-2xl font-bold text-navy">সচরাচর জিজ্ঞাসিত প্রশ্নাবলি (FAQ)</h2>
+            </div>
+            <p class="text-slate-600 text-sm sm:text-base mb-6">
+                তথ্য সংশোধন সংক্রান্ত সাধারণ কিছু প্রশ্নের উত্তর নিচে দেওয়া হলো:
+            </p>
+
+            <div class="space-y-3" id="faq-container">
+                <!-- FAQ 1 -->
+                <div class="faq-item bg-white rounded-xl border border-slate-200 overflow-hidden"
+                    data-open="true">
+                    <button type="button" onclick="toggleFaq(this)"
+                        class="w-full flex items-center justify-between gap-4 p-4 sm:p-5 text-left font-semibold text-navy hover:bg-slate-50 transition-colors cursor-pointer">
+                        <span>১. প্রোফাইল ইডিট করলে কি ইতিমধ্যে রেজিস্ট্রেশন করা বা হয়ে যাওয়া পরীক্ষার তথ্য ঠিক
+                            হবে?</span>
+                        <svg class="faq-chevron w-5 h-5 text-slate-400 shrink-0" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7">
+                            </path>
+                        </svg>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <div
+                                class="px-4 sm:px-5 pb-4 sm:pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                                না। প্রোফাইল ইডিট করলে তা কেবল <strong>পরবর্তী সকল পরীক্ষার জন্য</strong> কার্যকর হবে।
+                                চলমান বা ইতিমধ্যে রেজিস্ট্রেশন করা পরীক্ষার তথ্য সংশোধনের জন্য আপনাকে অবশ্যই
+                                <strong>Pre-Exam</strong> অথবা <strong>After-Exam Correction</strong>-এর মাধ্যমে আবেদন
+                                করতে হবে।
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="faq-item bg-white rounded-xl border border-slate-200 overflow-hidden"
+                    data-open="false">
+                    <button type="button" onclick="toggleFaq(this)"
+                        class="w-full flex items-center justify-between gap-4 p-4 sm:p-5 text-left font-semibold text-navy hover:bg-slate-50 transition-colors cursor-pointer">
+                        <span>২. ছবি পরিবর্তন করতে চাইলে কি ইংরেজি জন্ম নিবন্ধন দেওয়া যাবে?</span>
+                        <svg class="faq-chevron w-5 h-5 text-slate-400 shrink-0" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7">
+                            </path>
+                        </svg>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <div
+                                class="px-4 sm:px-5 pb-4 sm:pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                                না। ছবি পরিবর্তন বা সংশোধনের ক্ষেত্রে শুধুমাত্র <strong>NID অথবা Passport-এর স্ক্যান
+                                    কপি</strong> গ্রহণযোগ্য। জন্ম নিবন্ধন দিয়ে ছবি পরিবর্তন করা যাবে না।
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="faq-item bg-white rounded-xl border border-slate-200 overflow-hidden"
+                    data-open="false">
+                    <button type="button" onclick="toggleFaq(this)"
+                        class="w-full flex items-center justify-between gap-4 p-4 sm:p-5 text-left font-semibold text-navy hover:bg-slate-50 transition-colors cursor-pointer">
+                        <span>৩. আমি Pre-Exam Correction মিস করেছি, এখন কী করব?</span>
+                        <svg class="faq-chevron w-5 h-5 text-slate-400 shrink-0" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7">
+                            </path>
+                        </svg>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <div
+                                class="px-4 sm:px-5 pb-4 sm:pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                                আপনি পরীক্ষার দিন ও তার পরবর্তী ২ দিনের মধ্যে (মোট ৩ দিন) <strong>১,০০০ টাকা
+                                    (BDT)</strong> ফি প্রদান করে এবং উপযুক্ত ডকুমেন্ট আপলোড করে <strong>After-Exam
+                                    Correction</strong>-এর জন্য আবেদন করতে পারবেন।
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="faq-item bg-white rounded-xl border border-slate-200 overflow-hidden"
+                    data-open="false">
+                    <button type="button" onclick="toggleFaq(this)"
+                        class="w-full flex items-center justify-between gap-4 p-4 sm:p-5 text-left font-semibold text-navy hover:bg-slate-50 transition-colors cursor-pointer">
+                        <span>৪. উপযুক্ত ডকুমেন্ট ছাড়া আবেদন করলে কী হবে?</span>
+                        <svg class="faq-chevron w-5 h-5 text-slate-400 shrink-0" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7">
+                            </path>
+                        </svg>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <div
+                                class="px-4 sm:px-5 pb-4 sm:pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                                উপযুক্ত ও সঠিক ডকুমেন্ট আপলোড না করলে আপনার আবেদনটি <strong>সরাসরি বাতিল বলে গণ্য
+                                    হবে</strong> এবং বাকি পরীক্ষার্থীদের আবেদন প্রক্রিয়া করা হবে।
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="faq-item bg-white rounded-xl border border-slate-200 overflow-hidden"
+                    data-open="false">
+                    <button type="button" onclick="toggleFaq(this)"
+                        class="w-full flex items-center justify-between gap-4 p-4 sm:p-5 text-left font-semibold text-navy hover:bg-slate-50 transition-colors cursor-pointer">
+                        <span>৫. মার্কশিট বা সার্টিফিকেট হাতে পাওয়ার পর ভুল ধরা পড়লে কি নতুন সার্টিফিকেট পাব?</span>
+                        <svg class="faq-chevron w-5 h-5 text-slate-400 shrink-0" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7">
+                            </path>
+                        </svg>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <div
+                                class="px-4 sm:px-5 pb-4 sm:pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                                না। স্কোর রিপোর্ট ও সার্টিফিকেট একবারই ইস্যু করা হয় এবং তা রি-ইস্যু করা হয় না। জাপান
+                                কর্তৃপক্ষ অনুমোদন করলে কেবল অফিসিয়াল রেকর্ড সংশোধন হবে, আর প্রমাণের প্রয়োজন হলে আপনার
+                                প্রতিষ্ঠানকে <strong>Certificate of Merit (成績証明)</strong>-এর জন্য আবেদন করতে হবে।
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 6 -->
+                <div class="faq-item bg-white rounded-xl border border-slate-200 overflow-hidden"
+                    data-open="false">
+                    <button type="button" onclick="toggleFaq(this)"
+                        class="w-full flex items-center justify-between gap-4 p-4 sm:p-5 text-left font-semibold text-navy hover:bg-slate-50 transition-colors cursor-pointer">
+                        <span>৬. প্রাতিষ্ঠানিক মার্কশিট (Certificate of Merit)-এর জন্য কি আমি নিজে আবেদন করতে
+                            পারব?</span>
+                        <svg class="faq-chevron w-5 h-5 text-slate-400 shrink-0" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7">
+                            </path>
+                        </svg>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <div
+                                class="px-4 sm:px-5 pb-4 sm:pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                                না। এটি শুধুমাত্র সংশ্লিষ্ট শিক্ষাপ্রতিষ্ঠান বা কোম্পানি (যেমন: বিশ্ববিদ্যালয়,
+                                ল্যাঙ্গুয়েজ স্কুল, কোম্পানি) আপনার সম্মতি নিয়ে আবেদন করতে পারবে।
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 7 -->
+                <div class="faq-item bg-white rounded-xl border border-slate-200 overflow-hidden"
+                    data-open="false">
+                    <button type="button" onclick="toggleFaq(this)"
+                        class="w-full flex items-center justify-between gap-4 p-4 sm:p-5 text-left font-semibold text-navy hover:bg-slate-50 transition-colors cursor-pointer">
+                        <span>৭. After-Exam Correction অনুমোদিত হলে নতুন এডমিট কার্ড ও সার্টিফিকেট কবে পাব?</span>
+                        <svg class="faq-chevron w-5 h-5 text-slate-400 shrink-0" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7">
+                            </path>
+                        </svg>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <div
+                                class="px-4 sm:px-5 pb-4 sm:pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                                আবেদন অনুমোদিত হলে <strong>পরীক্ষার দিন থেকে ৭ দিনের মধ্যে</strong> রিভাইসড এডমিট কার্ড,
+                                পরবর্তীতে ইমেইলে সংশোধিত স্কোরশিট এবং যথাসময়ে সংশোধিত সার্টিফিকেট পাবেন।
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-navy text-blue-100/80 mt-12 border-t border-navy-light">
+        <div
+            class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+            <p class="font-medium text-white">NAT-TEST ঢাকা অফিস, বাংলাদেশ</p>
+            <p>সর্বস্বত্ব সংরক্ষিত &copy; NAT-TEST Bangladesh</p>
+        </div>
+    </footer>
+
+    <!-- Interactive JavaScript -->
+    <script>
+        // FAQ Accordion Toggle
+        function toggleFaq(button) {
+            const item = button.closest('.faq-item');
+            const isOpen = item.getAttribute('data-open') === 'true';
+            item.setAttribute('data-open', isOpen ? 'false' : 'true');
+        }
+
+        // Quick Stage Finder Data & Logic
+        const stageData = {
+            profile: {
+                title: 'আপনার করণীয়: স্টুডেন্ট পোর্টাল প্রোফাইল ইডিট (বিনামূল্যে)',
+                desc: 'প্রতি মাসের ১ থেকে ৫ তারিখের মধ্যে Student Portal-এ লগইন করে বিনামূল্যে প্রোফাইল তথ্য সংশোধন করুন। এটি পরবর্তী সকল পরীক্ষার জন্য স্থায়ীভাবে কার্যকর হবে।',
+                link: '#profile-edit'
+            },
+            pre: {
+                title: 'আপনার করণীয়: ধাপ ১ — Pre-Exam Correction (বিনামূল্যে)',
+                desc: 'এডমিট কার্ড ইস্যু/প্রেরণের ২ দিনের মধ্যে উপযুক্ত ডকুমেন্টসহ (NID/Passport/ইংরেজি জন্ম নিবন্ধন) Correction Portal-এ আবেদন করুন। পরীক্ষার আগেই সংশোধিত এডমিট কার্ড পাবেন।',
+                link: '#correction-stages'
+            },
+            after: {
+                title: 'আপনার করণীয়: ধাপ ২ — After-Exam Correction (ফি: ১,০০০ টাকা)',
+                desc: 'পরীক্ষার দিন ও তার পরবর্তী ২ দিনের মধ্যে ১,০০০ টাকা ফি ও উপযুক্ত ডকুমেন্টসহ Correction Portal-এ আবেদন করুন। অনুমোদিত হলে ৭ দিনের মধ্যে রিভাইসড এডমিট কার্ড এবং পরবর্তীতে সংশোধিত স্কোরশিট ও সার্টিফিকেট পাবেন।',
+                link: '#correction-stages'
+            },
+            issued: {
+                title: 'আপনার করণীয়: ধাপ ৩ — স্কোর রিপোর্ট প্রকাশের পর ও প্রাতিষ্ঠানিক মার্কশিট',
+                desc: 'স্কোর রিপোর্ট বা সার্টিফিকেট রি-ইস্যু হয় না। সরকারি ফটো আইডিসহ সরাসরি NAT-TEST ঢাকা অফিসে যোগাযোগ করুন। রেকর্ড আপডেট হলে প্রমাণের জন্য আপনার শিক্ষাপ্রতিষ্ঠান বা কোম্পানিকে Certificate of Merit (成績証明)-এর জন্য আবেদন করতে হবে।',
+                link: '#institutional-report'
+            }
+        };
+
+        function selectStage(key, btnElement) {
+            // Reset all button styles
+            document.querySelectorAll('.stage-btn').forEach(btn => {
+                btn.classList.remove('bg-navy', 'text-white', 'border-navy', 'shadow-sm');
+                btn.classList.add('bg-slate-50', 'text-slate-700', 'border-slate-200');
+            });
+
+            // Highlight active button
+            btnElement.classList.remove('bg-slate-50', 'text-slate-700', 'border-slate-200');
+            btnElement.classList.add('bg-navy', 'text-white', 'border-navy', 'shadow-sm');
+
+            // Populate result box
+            const info = stageData[key];
+            const resultBox = document.getElementById('stage-result');
+            resultBox.innerHTML = `
+                <div class="font-bold text-navy mb-1">${info.title}</div>
+                <p class="text-slate-700 leading-relaxed mb-2">${info.desc}</p>
+                <a href="${info.link}" class="inline-flex items-center gap-1 text-xs font-bold text-crimson hover:underline">
+                    বিস্তারিত অংশে যান &rarr;
+                </a>
+            `;
+            resultBox.classList.remove('hidden');
+        }
+
+        // Quick-Jump Navigation: Active Scroll-Spy & Reading Progress
+        (function () {
+            const navContainer = document.getElementById('quick-nav');
+            const navPills = document.querySelectorAll('.nav-pill');
+            const progressBar = document.getElementById('read-progress');
+            const sectionIds = Array.from(navPills).map(pill => pill.dataset.section);
+            const sections = sectionIds.map(id => document.getElementById(id)).filter(Boolean);
+
+            const activeClasses = ['border-navy', 'bg-navy', 'text-white', 'shadow-sm'];
+            const inactiveClasses = ['is-inactive', 'border-slate-200', 'bg-slate-50/80', 'text-slate-700', 'hover:border-navy/40', 'hover:bg-white', 'hover:text-navy', 'hover:shadow-sm'];
+            let lastActiveId = sectionIds[0];
+
+            function setActivePill(activeId) {
+                if (activeId === lastActiveId) return;
+                lastActiveId = activeId;
+                navPills.forEach(pill => {
+                    const icon = pill.querySelector('svg');
+                    if (pill.dataset.section === activeId) {
+                        pill.classList.remove(...inactiveClasses);
+                        pill.classList.add(...activeClasses);
+                        if (icon) {
+                            icon.classList.remove('text-slate-400', 'group-hover:text-crimson');
+                            icon.classList.add('text-crimson-light');
+                        }
+                        // Smoothly center active pill in horizontal mobile nav without affecting vertical scroll
+                        const pillCenter = pill.offsetLeft + pill.offsetWidth / 2;
+                        const navCenter = navContainer.clientWidth / 2;
+                        navContainer.scrollTo({ left: pillCenter - navCenter, behavior: 'smooth' });
+                    } else {
+                        pill.classList.remove(...activeClasses);
+                        pill.classList.add(...inactiveClasses);
+                        if (icon) {
+                            icon.classList.remove('text-crimson-light');
+                            icon.classList.add('text-slate-400', 'group-hover:text-crimson');
+                        }
+                    }
+                });
+            }
+
+            // Update active pill on click immediately
+            navPills.forEach(pill => {
+                pill.addEventListener('click', () => {
+                    setActivePill(pill.dataset.section);
+                });
+            });
+
+            // Scroll-spy & progress bar update
+            function onScroll() {
+                const scrollTop = window.scrollY;
+                const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+                if (docHeight > 0 && progressBar) {
+                    const progress = Math.min(100, Math.max(0, (scrollTop / docHeight) * 100));
+                    progressBar.style.width = progress + '%';
+                }
+
+                // Determine current section based on scroll position
+                const offset = 130;
+                let currentId = sectionIds[0];
+                for (const section of sections) {
+                    if (section.getBoundingClientRect().top <= offset) {
+                        currentId = section.id;
+                    }
+                }
+                if (window.innerHeight + scrollTop >= document.documentElement.scrollHeight - 20) {
+                    currentId = sectionIds[sectionIds.length - 1];
+                }
+                setActivePill(currentId);
+            }
+
+            window.addEventListener('scroll', onScroll, { passive: true });
+        })();
+    </script>
+</body>
+
+</html>
